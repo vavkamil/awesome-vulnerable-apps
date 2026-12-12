@@ -113,6 +113,7 @@ Paid tranining courses
 - [VAmPI](https://github.com/erev0s/VAmPI) - Vulnerable REST API with OWASP top 10 vulnerabilities for security testing
 - [OSS – OopsSec Store](https://github.com/kOaDT/oss-oopssec-store) - An intentionally vulnerable e-commerce application built with Next.js and React. A self-hosted CTF platform for web security training covering OWASP Top 10 vulnerabilities.
 - [Owasp VulnerableApp](https://github.com/SasanLabs/VulnerableApp) - A modular deliberately vulnerable application designed primarily for validating and benchmarking security scanners through reproducible test scenarios, while also supporting learning and experimentation.
+- [Ratchet Station](https://github.com/Curtis-Thomas/ratchet-station) - An open-source, deliberately vulnerable app with a live target that evolves: capture an OWASP Top 10 (2025) flag for first blood, the hole gets patched, and the next version ships harder.
 
 ### SQL Injection
 

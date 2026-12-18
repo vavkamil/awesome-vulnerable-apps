@@ -190,6 +190,7 @@ Paid tranining courses
 - [OSTE-Vulnerable-Web-Application](https://github.com/OSTEsayed/OSTE-Vulnerable-Web-Application) - Vulnerable Web application made with PHP/SQL designed to help new web testers gain some experience and test DAST tools for identifying web vulnerabilities.
 - [Vulnerable AI Lab](https://github.com/anpa1200/AI-PT-Lab) - Intentionally vulnerable AI agent lab for practicing RAG injection, tool misuse, memory poisoning, supply-chain compromise, and data exfiltration.
 - [Damn Vulnerable Model Context Protocol (DVMCP)](https://github.com/harishsg993010/damn-vulnerable-MCP-server) - An intentionally vulnerable MCP implementation with 10 challenges for learning MCP security, including prompt injection, tool poisoning, and token theft.
+- [Vulnerable LLM Lab](https://github.com/cyberchecklists/vulnerable-llm-lab) - Deliberately vulnerable AI helpdesk with 10 challenges, one per OWASP Top 10 for LLM Applications 2026 risk; runs locally with Ollama or in a no-GPU mock mode.
 
 ## Contribute
 

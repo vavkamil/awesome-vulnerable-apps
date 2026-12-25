@@ -191,6 +191,8 @@ Paid tranining courses
 - [Vulnerable AI Lab](https://github.com/anpa1200/AI-PT-Lab) - Intentionally vulnerable AI agent lab for practicing RAG injection, tool misuse, memory poisoning, supply-chain compromise, and data exfiltration.
 - [Damn Vulnerable Model Context Protocol (DVMCP)](https://github.com/harishsg993010/damn-vulnerable-MCP-server) - An intentionally vulnerable MCP implementation with 10 challenges for learning MCP security, including prompt injection, tool poisoning, and token theft.
 
+- [Break the Grader](https://github.com/dmar1313/break-the-grader) - Open-source challenge where you audit a fake company and try to break the grading engine that scores your findings.
+
 ## Contribute
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.

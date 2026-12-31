@@ -45,6 +45,7 @@ Online vulnerable app and CTFs
 - [Jackpot](https://hego.red/jackpot) - Ten vulnerable AI characters, one per OWASP LLM Top 10 category
 - [OverTheWire: Wargames](https://overthewire.org/wargames/)
 - [Agent Breaker](https://play.lakera.ai/agent-breaker)
+- [Greenjack](https://vgartg.github.io/greenjack/) - Browser game about hacking a simulated city: SQL injection, IDOR, JWT, SSRF and more ([source](https://github.com/vgartg/greenjack))
 
 ## Paid
 
